@@ -4,20 +4,26 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Origreen Calm Focus Matcha | Functional Matcha with 100mg L-Theanine</title>
-  <meta name="description" content="Functional matcha stick packs made with smooth ceremonial-style matcha, 100mg added L-theanine, and a touch of allulose for a clean, calm focus ritual." />
-  <link rel="canonical" href="https://example.com/" />
+  <meta name="description" content="Functional matcha stick packs made with smooth ceremonial-grade matcha, 100mg added L-theanine, and a touch of allulose for a clean, calm focus ritual." />
   <meta name="theme-color" content="#244b2d" />
 
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="assets/favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high" />
+
   <meta property="og:title" content="Origreen Calm Focus Matcha | Functional Matcha with 100mg L-Theanine" />
-  <meta property="og:description" content="Functional matcha stick packs made with smooth ceremonial-style matcha, 100mg added L-theanine, and a touch of allulose for a clean, calm focus ritual." />
+  <meta property="og:description" content="Functional matcha stick packs made with smooth ceremonial-grade matcha, 100mg added L-theanine, and a touch of allulose for a clean, calm focus ritual." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://example.com/hero-functional-matcha.png" />
-  <meta property="og:url" content="https://example.com/" />
+  <meta property="og:image" content="assets/og-share.jpg" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Origreen Calm Focus Matcha | Functional Matcha with 100mg L-Theanine" />
-  <meta name="twitter:description" content="Functional matcha stick packs made with smooth ceremonial-style matcha, 100mg added L-theanine, and a touch of allulose for a clean, calm focus ritual." />
-  <meta name="twitter:image" content="https://example.com/hero-functional-matcha.png" />
+  <meta name="twitter:description" content="Functional matcha stick packs made with smooth ceremonial-grade matcha, 100mg added L-theanine, and a touch of allulose for a clean, calm focus ritual." />
+  <meta name="twitter:image" content="assets/og-share.jpg" />
 
   <script type="application/ld+json">
     {
@@ -28,9 +34,62 @@
         "@type": "Brand",
         "name": "Origreen"
       },
-      "description": "Functional matcha stick packs made with smooth ceremonial-style matcha, 100mg added L-theanine, and a touch of allulose.",
-      "image": "https://example.com/hero-functional-matcha.png",
-      "category": "Functional beverage"
+      "description": "Functional matcha stick packs (30 single-serve sticks) made with smooth ceremonial-grade matcha, 100mg added L-theanine, and a touch of allulose.",
+      "image": "assets/og-share.jpg",
+      "category": "Functional beverage",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.amazon.com/dp/B0HCL88TWN?th=1",
+        "availability": "https://schema.org/InStock"
+      }
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much L-theanine is added?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each single-serve stick (5g) contains 100mg of added L-theanine alongside ceremonial-grade matcha for calm, steady focus."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it sweet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is lightly balanced with a touch of allulose to soften bitterness, but it is not designed to taste like a sweetened drink."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it contain caffeine?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Matcha naturally contains caffeine. OG Matcha pairs matcha with added L-theanine for a smoother caffeine experience."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it zero calorie?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each serving is lightly balanced with allulose instead of table sugar for a low-calorie cup. Check the Nutrition Facts panel on the box for exact per-serving values."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a bamboo whisk?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It is made for simple daily use. Stir it, shake it, or mix it with water, milk, or oat milk."
+          }
+        }
+      ]
     }
   </script>
 
@@ -48,6 +107,7 @@
       --muted: #6e756b;
       --line: #ded5c3;
       --white: #fffdf7;
+      --serif: "Fraunces", Georgia, "Times New Roman", serif;
     }
 
     * { box-sizing: border-box; }
@@ -227,19 +287,21 @@
     }
 
     h1 {
-      font-size: clamp(48px, 7vw, 104px);
-      line-height: .95;
+      font-family: var(--serif);
+      font-size: clamp(46px, 6.4vw, 94px);
+      line-height: 1.02;
       margin: 0;
-      font-weight: 800;
-      letter-spacing: -.03em;
+      font-weight: 600;
+      letter-spacing: -.025em;
     }
 
     h2 {
-      font-size: clamp(34px, 4.4vw, 68px);
-      line-height: 1;
+      font-family: var(--serif);
+      font-size: clamp(32px, 4.1vw, 62px);
+      line-height: 1.06;
       margin: 12px 0 20px;
-      font-weight: 800;
-      letter-spacing: -.03em;
+      font-weight: 600;
+      letter-spacing: -.02em;
       max-width: 1120px;
     }
 
@@ -735,6 +797,243 @@
       color: var(--green);
     }
 
+    /* Comparison table */
+    .compare-wrap {
+      margin-top: 32px;
+      border: 1px solid rgba(222,213,195,.95);
+      border-radius: 20px;
+      background: rgba(255,253,247,.84);
+      box-shadow: 0 18px 42px rgba(36,75,45,.06);
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .compare-table {
+      width: 100%;
+      min-width: 680px;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 15px;
+    }
+
+    .compare-table th,
+    .compare-table td {
+      padding: 18px 20px;
+      border-bottom: 1px solid rgba(222,213,195,.68);
+      vertical-align: middle;
+    }
+
+    .compare-table tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .compare-table thead th {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: rgba(244,239,227,.55);
+    }
+
+    .compare-table thead th:first-child {
+      color: var(--ink);
+    }
+
+    .compare-table .is-og {
+      background: rgba(183,216,106,.16);
+      color: var(--deep);
+      font-weight: 600;
+    }
+
+    .compare-table thead th.is-og {
+      background: var(--green);
+      color: #fff;
+      letter-spacing: .08em;
+    }
+
+    .compare-table td:first-child {
+      font-weight: 700;
+      color: var(--green);
+    }
+
+    .compare-table td:not(:first-child):not(.is-og) {
+      color: var(--muted);
+    }
+
+    .cmp-yes {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    .cmp-yes::before {
+      content: "✓";
+      width: 20px;
+      height: 20px;
+      border-radius: 999px;
+      background: var(--green);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: none;
+    }
+
+    .cmp-no {
+      color: #8c897f;
+    }
+
+    /* What's Inside / Product Specs */
+    .inside {
+      background:
+        radial-gradient(circle at 12% 18%, rgba(183,216,106,.14), transparent 44%),
+        linear-gradient(180deg, rgba(255,253,247,.90), rgba(244,239,227,.64));
+    }
+
+    .inside-grid {
+      display: grid;
+      grid-template-columns: .88fr 1.12fr;
+      gap: 42px;
+      align-items: center;
+    }
+
+    .inside-pack {
+      background: #ffffff;
+      border: 1px solid rgba(222,213,195,.9);
+      border-radius: 24px;
+      padding: 28px 28px 22px;
+      box-shadow: 0 24px 56px rgba(36,75,45,.08);
+      max-width: 520px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .inside-pack img {
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+    }
+
+    .inside-pack-caption {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(222,213,195,.65);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--green);
+    }
+
+    .inside-pack-caption span:last-child {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .spec-metrics {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin: 26px 0 24px;
+    }
+
+    .spec-tile {
+      background: rgba(255,253,247,.88);
+      border: 1px solid rgba(222,213,195,.92);
+      border-radius: 14px;
+      padding: 16px 14px;
+    }
+
+    .spec-tile strong {
+      display: block;
+      font-size: 26px;
+      line-height: 1.05;
+      color: var(--green);
+      letter-spacing: -.02em;
+    }
+
+    .spec-tile span {
+      display: block;
+      margin-top: 6px;
+      font-size: 12px;
+      line-height: 1.35;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .ingredient-list {
+      border-top: 1px solid rgba(222,213,195,.82);
+    }
+
+    .ingredient-row {
+      padding: 15px 0;
+      border-bottom: 1px solid rgba(222,213,195,.82);
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 16px;
+      align-items: baseline;
+    }
+
+    .ingredient-row strong {
+      color: var(--green);
+      font-size: 15px;
+    }
+
+    .ingredient-row p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.55;
+    }
+
+    .diet-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 22px;
+    }
+
+    .diet-badges span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(183,216,106,.22);
+      border: 1px solid rgba(110,150,62,.32);
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .inside-foot {
+      margin-top: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .inside-foot a {
+      color: var(--green);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
     .moments {
       background: rgba(244,239,227,.72);
     }
@@ -969,6 +1268,95 @@
       line-height: 1.6;
     }
 
+    .ritual-spec {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: rgba(183,216,106,.20);
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .01em;
+    }
+
+    .taste-card {
+      margin-top: 28px;
+      padding: 32px 34px;
+      border-radius: 20px;
+      background: #ffffff;
+      border: 1px solid rgba(222,213,195,.92);
+      box-shadow: 0 16px 38px rgba(36,75,45,.05);
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .taste-intro small {
+      display: block;
+      color: var(--leaf);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .taste-intro h3 {
+      margin: 0 0 12px;
+      font-size: 26px;
+      line-height: 1.12;
+      color: var(--green);
+    }
+
+    .taste-intro p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .taste-meters {
+      display: grid;
+      gap: 16px;
+    }
+
+    .taste-row {
+      display: grid;
+      gap: 7px;
+    }
+
+    .taste-row-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      font-size: 14px;
+    }
+
+    .taste-row-head strong {
+      color: var(--green);
+    }
+
+    .taste-row-head span {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .taste-track {
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(222,213,195,.55);
+      overflow: hidden;
+    }
+
+    .taste-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--leaf), var(--green));
+    }
+
     .philosophy {
       background:
         radial-gradient(circle at 82% 20%, rgba(183,216,106,.11), transparent 42%),
@@ -1055,11 +1443,178 @@
     .final-line {
       margin-top: 34px;
       color: var(--green);
+      font-family: var(--serif);
       font-size: clamp(23px, 2.7vw, 38px);
-      line-height: 1.12;
-      font-weight: 700;
-      letter-spacing: -.02em;
+      line-height: 1.15;
+      font-weight: 600;
+      letter-spacing: -.015em;
       max-width: 760px;
+    }
+
+    /* Matcha Journal / Guides */
+    .guides {
+      background: linear-gradient(180deg, rgba(244,239,227,.55), rgba(251,247,236,.85));
+    }
+
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 38px;
+    }
+
+    .guide-card {
+      display: flex;
+      flex-direction: column;
+      background: rgba(255,253,247,.9);
+      border: 1px solid rgba(222,213,195,.92);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 14px 32px rgba(36,75,45,.045);
+      transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+    }
+
+    .guide-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(110,150,62,.55);
+      box-shadow: 0 22px 44px rgba(36,75,45,.09);
+    }
+
+    .guide-thumb {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #efe7d8;
+    }
+
+    .guide-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .guide-body {
+      padding: 24px 24px 26px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .guide-body small {
+      color: var(--leaf);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .guide-body h3 {
+      font-family: var(--serif);
+      font-weight: 600;
+      font-size: 22px;
+      line-height: 1.22;
+      color: var(--green);
+      margin: 0 0 10px;
+    }
+
+    .guide-body p {
+      margin: 0 0 18px;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--muted);
+      flex: 1;
+    }
+
+    .guide-more {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--green);
+    }
+
+    /* Lead capture / Origreen List */
+    .newsletter {
+      background: rgba(251,247,236,.95);
+      padding-top: 64px;
+      padding-bottom: 64px;
+    }
+
+    .newsletter-card {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 40px 44px;
+      border-radius: 24px;
+      background:
+        radial-gradient(circle at 92% 14%, rgba(183,216,106,.24), transparent 44%),
+        #ffffff;
+      border: 1px solid rgba(222,213,195,.95);
+      box-shadow: 0 18px 42px rgba(36,75,45,.06);
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .newsletter-copy h2 {
+      font-size: clamp(28px, 3.2vw, 42px);
+      margin: 10px 0 12px;
+      color: var(--green);
+    }
+
+    .newsletter-copy p {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--muted);
+      max-width: 500px;
+    }
+
+    .newsletter-form {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .newsletter-form input[type="email"] {
+      flex: 1 1 220px;
+      min-height: 50px;
+      padding: 0 18px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--ink);
+      font-size: 15px;
+    }
+
+    .newsletter-form button {
+      min-height: 50px;
+      padding: 0 24px;
+      border: 0;
+      border-radius: 999px;
+      background: var(--green);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background .2s ease;
+    }
+
+    .newsletter-form button:hover {
+      background: var(--deep);
+    }
+
+    .newsletter-note {
+      margin-top: 10px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .newsletter-status {
+      margin-top: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--green);
+      min-height: 20px;
     }
 
     .faq {
@@ -1115,13 +1670,78 @@
     .faq-item.open .faq-answer { display: block; }
     .faq-item.open .faq-question span { transform: rotate(45deg); }
 
-    .waitlist {
-      background: var(--ink);
+    .shop-cta {
+      background:
+        radial-gradient(circle at 82% 20%, rgba(183,216,106,.16), transparent 44%),
+        var(--ink);
       color: white;
-      text-align: center;
     }
 
-    .waitlist .btn.primary {
+    .shop-card {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 48px;
+      align-items: center;
+      padding: 40px 44px;
+      border-radius: 26px;
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.12);
+    }
+
+    .shop-pack {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 18px;
+      box-shadow: 0 22px 48px rgba(0,0,0,.28);
+    }
+
+    .shop-pack img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+    }
+
+    .shop-copy {
+      text-align: left;
+    }
+
+    .shop-copy .kicker {
+      color: var(--matcha);
+    }
+
+    .shop-copy h2 {
+      color: #ffffff;
+      margin-bottom: 16px;
+    }
+
+    .shop-copy p {
+      color: rgba(255,255,255,.78);
+      font-size: 17px;
+      line-height: 1.6;
+      max-width: 560px;
+      margin: 0 0 22px;
+    }
+
+    .shop-bullets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      margin-bottom: 28px;
+      color: rgba(255,255,255,.88);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .shop-bullets span::before {
+      content: "✓ ";
+      color: var(--matcha);
+      font-weight: 800;
+    }
+
+    .shop-cta .btn.primary {
       background: var(--matcha);
       color: var(--deep);
     }
@@ -1129,24 +1749,116 @@
     footer {
       background: #142119;
       color: white;
-      padding: 54px 5vw;
+      padding: 58px 5vw 42px;
+    }
+
+    .footer-top {
       display: flex;
       justify-content: space-between;
+      align-items: flex-start;
       gap: 40px;
+      padding-bottom: 34px;
+      border-bottom: 1px solid rgba(255,255,255,.12);
     }
 
     footer p {
-      color: rgba(255,255,255,.62);
+      color: rgba(255,255,255,.66);
       max-width: 420px;
       line-height: 1.6;
+      margin: 14px 0 0;
     }
 
     .footer-links {
       display: flex;
-      gap: 18px;
+      gap: 18px 22px;
       flex-wrap: wrap;
-      color: rgba(255,255,255,.78);
+      color: rgba(255,255,255,.82);
       font-weight: 600;
+      padding-top: 8px;
+    }
+
+    .footer-links a:hover {
+      color: var(--matcha);
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      line-height: 1.6;
+      color: rgba(255,255,255,.48);
+    }
+
+    .footer-disclaimer {
+      max-width: 680px;
+    }
+
+    /* Mobile sticky bottom CTA */
+    .sticky-mobile-cta {
+      display: none;
+    }
+
+    @media (max-width: 768px) {
+      .sticky-mobile-cta {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        z-index: 30;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 10px 12px 10px 16px;
+        border-radius: 16px;
+        background: rgba(23, 53, 31, 0.96);
+        backdrop-filter: blur(12px);
+        color: #fff;
+        box-shadow: 0 14px 32px rgba(0,0,0,.28);
+        border: 1px solid rgba(183,216,106,.32);
+        transform: translateY(120%);
+        opacity: 0;
+        pointer-events: none;
+        transition: transform .25s ease, opacity .25s ease;
+      }
+
+      .sticky-mobile-cta.visible {
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .sticky-mobile-meta strong {
+        display: block;
+        font-size: 14px;
+        line-height: 1.2;
+      }
+
+      .sticky-mobile-meta span {
+        display: block;
+        font-size: 12px;
+        color: rgba(255,255,255,.74);
+        margin-top: 2px;
+      }
+
+      .sticky-mobile-btn {
+        flex: none;
+        padding: 10px 16px;
+        border-radius: 999px;
+        background: var(--matcha);
+        color: var(--deep);
+        font-size: 13px;
+        font-weight: 800;
+        white-space: nowrap;
+      }
+
+      footer {
+        padding-bottom: 92px;
+      }
     }
 
     @media (min-width: 981px) and (max-width: 1500px) {
@@ -1249,11 +1961,57 @@
       .hero,
       .formula-layout,
       .why-compare,
+      .inside-grid,
+      .taste-card,
+      .guide-grid,
+      .newsletter-card,
+      .shop-card,
       .photo-grid,
       .origin-standard-layout,
       .ritual-grid,
       .philosophy-layout {
         grid-template-columns: 1fr;
+      }
+
+      .newsletter-card {
+        padding: 30px 24px;
+        gap: 24px;
+      }
+
+      .spec-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .ingredient-row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+
+      .shop-card {
+        padding: 28px 24px;
+        gap: 28px;
+      }
+
+      .shop-pack {
+        max-width: 280px;
+        margin: 0 auto;
+      }
+
+      .shop-copy {
+        text-align: center;
+      }
+
+      .shop-copy p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .shop-bullets {
+        justify-content: center;
+      }
+
+      .footer-top {
+        flex-direction: column;
       }
 
       .quality-grid {
@@ -1278,8 +2036,6 @@
       .process-card img {
         height: 132px;
       }
-
-      footer { flex-direction: column; }
     }
 
     @media (max-width: 980px) {
@@ -1308,6 +2064,10 @@
 
       .formula-grid {
         grid-template-columns: 1fr;
+      }
+
+      .taste-card {
+        padding: 24px 20px;
       }
     }
   </style>
@@ -1343,19 +2103,18 @@
         <div class="eyebrow">Functional Matcha for Calm Focus</div>
         <h1>Matcha, upgraded for calm focus.</h1>
         <p>
-          Smooth ceremonial-style matcha with 100mg added L-theanine and a touch of allulose
+          Smooth ceremonial-grade matcha with 100mg added L-theanine and a touch of allulose
           to soften bitterness &mdash; made for clean energy, steady focus, and an easy daily ritual.
         </p>
-        <!-- Internal compliance reminder: final label claims must be reviewed against final formula and documentation before launch. -->
         <div class="actions">
           <a class="btn primary" href="https://www.amazon.com/dp/B0HCL88TWN?th=1" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
           <a class="btn secondary" href="#why">See Why OG</a>
         </div>
         <div class="proof-bar" aria-label="Product highlights">
           <span>100mg L-Theanine Added</span>
-          <span>Ceremonial-Style Matcha</span>
+          <span>Ceremonial Grade Matcha</span>
           <span>Lightly Balanced with Allulose</span>
-          <span>Easy Stick Packs</span>
+          <span>30 Single-Serve Sticks</span>
         </div>
       </div>
 
@@ -1441,7 +2200,7 @@
       <div class="why-compare" aria-label="Coffee, traditional matcha, and OG Matcha comparison">
         <div class="why-card">
           <div class="why-card-image">
-            <img src="assets/img_09_aa57a6a1.png" alt="Split scene of afternoon coffee causing head pressure at a laptop and restless sleep later at night" width="1680" height="960" loading="lazy" decoding="async">
+            <img src="assets/img_09_aa57a6a1.webp" alt="Split scene of afternoon coffee causing head pressure at a laptop and restless sleep later at night" width="1680" height="960" loading="lazy" decoding="async">
           </div>
           <div class="why-card-body">
             <small>01</small>
@@ -1452,7 +2211,7 @@
 
         <div class="why-card">
           <div class="why-card-image">
-            <img src="assets/img_10_aa57a6a1.png" alt="Split scene showing a beautiful traditional matcha ritual beside used matcha tools ready to rinse" width="1672" height="941" loading="lazy" decoding="async">
+            <img src="assets/img_10_aa57a6a1.webp" alt="Split scene showing a beautiful traditional matcha ritual beside used matcha tools ready to rinse" width="1672" height="941" loading="lazy" decoding="async">
           </div>
           <div class="why-card-body">
             <small>02</small>
@@ -1463,7 +2222,7 @@
 
         <div class="why-card highlight">
           <div class="why-card-image">
-            <img src="assets/img_11_newpack.png" alt="Split scene showing easy OG Matcha preparation and a relaxed office drinking moment afterward" width="1672" height="941" loading="lazy" decoding="async">
+            <img src="assets/img_11_newpack.webp" alt="Split scene showing easy OG Matcha preparation and a relaxed office drinking moment afterward" width="1672" height="941" loading="lazy" decoding="async">
           </div>
           <div class="why-card-body">
             <small>03</small>
@@ -1471,6 +2230,57 @@
             <p>A functional matcha stick with 100mg added L-theanine and a restrained allulose balance &mdash; made for clean energy without turning into a sweet energy drink.</p>
           </div>
         </div>
+      </div>
+
+      <div class="compare-wrap" role="region" aria-label="Feature comparison table">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th scope="col">What Matters</th>
+              <th scope="col" class="is-og">Origreen OG Matcha</th>
+              <th scope="col">Afternoon Coffee</th>
+              <th scope="col">Traditional Matcha</th>
+              <th scope="col">Sweet Energy Drinks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>100mg Added L-Theanine</td>
+              <td class="is-og"><span class="cmp-yes">Measured in every stick</span></td>
+              <td class="cmp-no">&mdash;</td>
+              <td>Naturally low</td>
+              <td class="cmp-no">Rarely included</td>
+            </tr>
+            <tr>
+              <td>Calm, Steady Focus*</td>
+              <td class="is-og"><span class="cmp-yes">Smooth, balanced lift</span></td>
+              <td>Can feel sharp or jittery</td>
+              <td>Gentle</td>
+              <td>Fast spike &amp; crash</td>
+            </tr>
+            <tr>
+              <td>Taste Profile</td>
+              <td class="is-og"><span class="cmp-yes">Smooth, lightly softened</span></td>
+              <td>Acidic or heavy</td>
+              <td>Can taste bitter</td>
+              <td>Overly sweet</td>
+            </tr>
+            <tr>
+              <td>Prep Time</td>
+              <td class="is-og"><span class="cmp-yes">~15 sec (stir or shake)</span></td>
+              <td>Brew or cafe run</td>
+              <td>Sift, whisk &amp; rinse</td>
+              <td>Open &amp; pour</td>
+            </tr>
+            <tr>
+              <td>Portable Stick Format</td>
+              <td class="is-og"><span class="cmp-yes">5g travel-ready sticks</span></td>
+              <td class="cmp-no">Not portable</td>
+              <td class="cmp-no">Loose tin &amp; tools</td>
+              <td>Bulky cans</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
@@ -1487,13 +2297,13 @@
 
       <div class="formula-layout">
         <div class="formula-visual">
-          <img src="assets/img_12_0c992025.png" alt="Visual balance of matcha, L-theanine, caffeine, and allulose" width="1680" height="945" loading="lazy" decoding="async">
+          <img src="assets/img_12_0c992025.webp" alt="Visual balance of matcha, L-theanine, caffeine, and allulose" width="1680" height="945" loading="lazy" decoding="async">
         </div>
 
         <div class="formula-grid">
           <div class="formula-card">
             <small>01</small>
-            <h3>Smooth Ceremonial-Style Matcha</h3>
+            <h3>Smooth Ceremonial Grade Matcha</h3>
             <p>Selected for vibrant green color, fresh aroma, and a rounded taste profile that works with water, milk, or oat milk.</p>
           </div>
 
@@ -1519,6 +2329,70 @@
 
     </section>
 
+    <section class="inside" id="inside">
+      <div class="inside-grid">
+        <div class="inside-pack">
+          <img src="assets/pack.webp" alt="Origreen Calm Focus Matcha Beverage Mix box with 30 single-serve sticks and one 5g stick pack" width="1200" height="1200" loading="lazy" decoding="async">
+          <div class="inside-pack-caption">
+            <span>30 Single-Serve Sticks</span>
+            <span>Net Wt 5.29 oz (150 g)</span>
+          </div>
+        </div>
+
+        <div class="inside-panel">
+          <span class="kicker">What&rsquo;s Inside Each Box</span>
+          <h2>Simple formula. Full transparency.</h2>
+
+          <div class="spec-metrics" aria-label="Key product specifications">
+            <div class="spec-tile">
+              <strong>30</strong>
+              <span>Single-serve sticks</span>
+            </div>
+            <div class="spec-tile">
+              <strong>5g</strong>
+              <span>Per stick (0.18 oz)</span>
+            </div>
+            <div class="spec-tile">
+              <strong>100mg</strong>
+              <span>Added L-theanine</span>
+            </div>
+            <div class="spec-tile">
+              <strong>~15s</strong>
+              <span>No whisk required</span>
+            </div>
+          </div>
+
+          <div class="ingredient-list">
+            <div class="ingredient-row">
+              <strong>Ceremonial Grade Matcha</strong>
+              <p>Smooth, shade-grown green tea leaf powder with naturally occurring caffeine for clean daily energy.</p>
+            </div>
+            <div class="ingredient-row">
+              <strong>Added L-Theanine (100mg)</strong>
+              <p>Measured amino acid paired directly with matcha to support calm, steady focus without jitters.*</p>
+            </div>
+            <div class="ingredient-row">
+              <strong>Touch of Allulose</strong>
+              <p>Restrained plant-based balance to soften matcha&rsquo;s edge &mdash; without turning your cup into a sweet drink.</p>
+            </div>
+          </div>
+
+          <div class="diet-badges" aria-label="Dietary attributes">
+            <span>Vegan</span>
+            <span>Non-GMO</span>
+            <span>Gluten-Free</span>
+            <span>Plant-Based</span>
+            <span>No Whisk Needed</span>
+          </div>
+
+          <div class="inside-foot">
+            <span>Complete Nutrition Facts printed on every box and shown on Amazon.</span>
+            <a href="https://www.amazon.com/dp/B0HCL88TWN?th=1" target="_blank" rel="noopener noreferrer">View on Amazon &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="origin" id="origin">
       <div class="section-head">
         <span class="kicker">Origin &amp; Matcha Standard</span>
@@ -1533,7 +2407,7 @@
       <div class="origin-standard-layout">
         <div class="origin-visual-stack">
           <div class="origin-hero-visual">
-            <img src="assets/img_05_9078cf85.png" alt="Vibrant green matcha powder and fresh tea leaves on warm paper" width="1600" height="1000" loading="lazy" decoding="async">
+            <img src="assets/img_05_9078cf85.webp" alt="Vibrant green matcha powder and fresh tea leaves on warm paper" width="1600" height="1000" loading="lazy" decoding="async">
           </div>
         </div>
 
@@ -1579,32 +2453,32 @@
 
       <div class="origin-gallery" aria-label="Matcha process gallery">
         <div class="process-card">
-          <img src="assets/img_13_9078cf85.png" alt="Tea plants grown under shade covering for matcha cultivation" width="1456" height="1024" loading="lazy" decoding="async">
+          <img src="assets/img_13_9078cf85.webp" alt="Tea plants grown under shade covering for matcha cultivation" width="1456" height="1024" loading="lazy" decoding="async">
           <h3>Shaded Cultivation</h3>
         </div>
 
         <div class="process-card">
-          <img src="assets/img_14_9078cf85.png" alt="Hand selecting tender young tea leaves" width="1456" height="1024" loading="lazy" decoding="async">
+          <img src="assets/img_14_9078cf85.webp" alt="Hand selecting tender young tea leaves" width="1456" height="1024" loading="lazy" decoding="async">
           <h3>Hand Picking</h3>
         </div>
 
         <div class="process-card">
-          <img src="assets/img_15_306e7325.png" alt="Simplified steam fixing process illustration for preserving tea color and freshness" width="1456" height="1024" loading="lazy" decoding="async">
+          <img src="assets/img_15_306e7325.webp" alt="Simplified steam fixing process illustration for preserving tea color and freshness" width="1456" height="1024" loading="lazy" decoding="async">
           <h3>Steam Fixing</h3>
         </div>
 
         <div class="process-card">
-          <img src="assets/img_16_6a8b1b14.png" alt="Simplified second drying process illustration for matcha leaf material" width="1456" height="1024" loading="lazy" decoding="async">
+          <img src="assets/img_16_6a8b1b14.webp" alt="Simplified second drying process illustration for matcha leaf material" width="1456" height="1024" loading="lazy" decoding="async">
           <h3>Second Drying</h3>
         </div>
 
         <div class="process-card">
-          <img src="assets/img_17_d7684476.png" alt="Simplified second screening and sorting process illustration" width="1456" height="1024" loading="lazy" decoding="async">
+          <img src="assets/img_17_d7684476.webp" alt="Simplified second screening and sorting process illustration" width="1456" height="1024" loading="lazy" decoding="async">
           <h3>Second Screening</h3>
         </div>
 
         <div class="process-card">
-          <img src="assets/img_18_306e7325.png" alt="Ultra-fine milling process illustration turning refined tea material into matcha powder" width="1456" height="1024" loading="lazy" decoding="async">
+          <img src="assets/img_18_306e7325.webp" alt="Ultra-fine milling process illustration turning refined tea material into matcha powder" width="1456" height="1024" loading="lazy" decoding="async">
           <h3>Ultra-Fine Milling</h3>
         </div>
       </div>
@@ -1662,15 +2536,17 @@
           <img src="assets/latte.webp" alt="Stirring a homemade matcha latte in a bright kitchen beside the Calm Focus box" width="1600" height="900" loading="lazy" decoding="async">
           <div class="ritual-copy">
             <h3>Latte</h3>
-            <p>Stir into milk or oat milk for a softer cup.</p>
+            <span class="ritual-spec">1 stick &middot; 6&ndash;8 oz warm milk or oat milk &middot; Stir 15s</span>
+            <p>Stir into warm milk or oat milk for a softer, rounded daily cup.</p>
           </div>
         </div>
 
         <div class="ritual-card">
-          <img src="assets/img_21_newpack.png" alt="Iced matcha drink on an office desk" width="1672" height="941" loading="lazy" decoding="async">
+          <img src="assets/img_21_newpack.webp" alt="Iced matcha drink on an office desk" width="1672" height="941" loading="lazy" decoding="async">
           <div class="ritual-copy">
             <h3>Iced</h3>
-            <p>Pour over ice for a lighter afternoon drink.</p>
+            <span class="ritual-spec">1 stick &middot; 6&ndash;8 oz cold water or milk + ice &middot; Stir or shake</span>
+            <p>Mix cold and pour over ice for a crisp, lighter afternoon reset.</p>
           </div>
         </div>
 
@@ -1678,7 +2554,61 @@
           <img src="assets/morning.webp" alt="Holding a cream shaker bottle of matcha and a stick pack, gym bag on the shoulder" width="1600" height="900" loading="lazy" decoding="async">
           <div class="ritual-copy">
             <h3>Shake</h3>
-            <p>Add water, shake, and take it with you.</p>
+            <span class="ritual-spec">1 stick &middot; 8&ndash;10 oz cold water &middot; Shake 10s</span>
+            <p>Add water to any bottle or shaker, shake well, and take it with you.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="taste-card" aria-label="Taste and texture profile">
+        <div class="taste-intro">
+          <small>Taste &amp; Texture Profile</small>
+          <h3>Clean matcha, never syrupy.</h3>
+          <p>
+            Formulated for people who want matcha&rsquo;s fresh green clarity without harsh bitterness
+            or coffee-shop syrup sweetness.
+          </p>
+        </div>
+
+        <div class="taste-meters">
+          <div class="taste-row">
+            <div class="taste-row-head">
+              <strong>Bitterness</strong>
+              <span>1 / 5 &middot; Softened</span>
+            </div>
+            <div class="taste-track" role="progressbar" aria-label="Bitterness 1 out of 5" aria-valuenow="1" aria-valuemin="0" aria-valuemax="5">
+              <div class="taste-fill" style="width: 20%;"></div>
+            </div>
+          </div>
+
+          <div class="taste-row">
+            <div class="taste-row-head">
+              <strong>Sweetness</strong>
+              <span>1.5 / 5 &middot; Barely there</span>
+            </div>
+            <div class="taste-track" role="progressbar" aria-label="Sweetness 1.5 out of 5" aria-valuenow="1.5" aria-valuemin="0" aria-valuemax="5">
+              <div class="taste-fill" style="width: 30%;"></div>
+            </div>
+          </div>
+
+          <div class="taste-row">
+            <div class="taste-row-head">
+              <strong>Smoothness</strong>
+              <span>5 / 5 &middot; Clean finish</span>
+            </div>
+            <div class="taste-track" role="progressbar" aria-label="Smoothness 5 out of 5" aria-valuenow="5" aria-valuemin="0" aria-valuemax="5">
+              <div class="taste-fill" style="width: 100%;"></div>
+            </div>
+          </div>
+
+          <div class="taste-row">
+            <div class="taste-row-head">
+              <strong>Ease of Mixing</strong>
+              <span>5 / 5 &middot; No whisk needed</span>
+            </div>
+            <div class="taste-track" role="progressbar" aria-label="Ease of Mixing 5 out of 5" aria-valuenow="5" aria-valuemin="0" aria-valuemax="5">
+              <div class="taste-fill" style="width: 100%;"></div>
+            </div>
           </div>
         </div>
       </div>
@@ -1701,7 +2631,7 @@
 
         <div>
           <div class="philosophy-visual">
-            <img src="assets/img_23_cd050a3b.png" alt="Warm river valley landscape with water, trees, and open natural light" width="1536" height="1536" loading="lazy" decoding="async">
+            <img src="assets/img_23_cd050a3b.webp" alt="Warm river valley landscape with water, trees, and open natural light" width="1536" height="1536" loading="lazy" decoding="async">
           </div>
 
           <div class="belief-list">
@@ -1737,12 +2667,60 @@
       </div>
     </section>
 
+    <section class="guides" id="guides">
+      <div class="section-head">
+        <span class="kicker">Matcha Journal</span>
+        <h2>Notes on calm focus &amp; daily matcha.</h2>
+        <p class="lead">
+          Short, practical guides on how our formula works and how to build an easier daily ritual.
+        </p>
+      </div>
+
+      <div class="guide-grid">
+        <a class="guide-card" href="guides/matcha-l-theanine-calm-focus.html">
+          <div class="guide-thumb">
+            <img src="assets/img_12_0c992025.webp" alt="Matcha, L-theanine, natural caffeine, and allulose balance diagram" width="1680" height="945" loading="lazy" decoding="async">
+          </div>
+          <div class="guide-body">
+            <small>Formula &amp; Focus &middot; 4 min</small>
+            <h3>Matcha + 100mg L-Theanine: Why Calm Focus Beats an Afternoon Coffee</h3>
+            <p>Why pairing matcha&rsquo;s natural caffeine with measured L-theanine creates a steadier 2 PM lift.</p>
+            <span class="guide-more">Read guide &rarr;</span>
+          </div>
+        </a>
+
+        <a class="guide-card" href="guides/allulose-in-matcha.html">
+          <div class="guide-thumb">
+            <img src="assets/img_05_9078cf85.webp" alt="Vibrant green matcha powder and fresh tea leaves" width="1600" height="1000" loading="lazy" decoding="async">
+          </div>
+          <div class="guide-body">
+            <small>Ingredients &middot; 3 min</small>
+            <h3>Why We Use a Touch of Allulose (Instead of Sugar or Stevia) in Matcha</h3>
+            <p>How a light plant-based balance softens bitterness without syrupy sweetness or aftertaste.</p>
+            <span class="guide-more">Read guide &rarr;</span>
+          </div>
+        </a>
+
+        <a class="guide-card" href="guides/iced-matcha-without-whisk.html">
+          <div class="guide-thumb">
+            <img src="assets/img_21_newpack.webp" alt="Iced matcha glass beside an Origreen stick pack on an office desk" width="1672" height="941" loading="lazy" decoding="async">
+          </div>
+          <div class="guide-body">
+            <small>How to Make &middot; 3 min</small>
+            <h3>How to Make Iced Matcha in 15 Seconds Without a Bamboo Whisk</h3>
+            <p>Three fast, clump-free methods for cold water, oat milk, and warm cups anywhere.</p>
+            <span class="guide-more">Read guide &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
     <section class="faq" id="faq">
       <div class="section-head">
         <span class="kicker">FAQ</span>
         <h2>Good to know before your first stick.</h2>
         <p class="lead">
-          Clear answers, with final label details to be confirmed before launch.
+          Clear answers about our formula, taste, and daily use.
         </p>
       </div>
 
@@ -1753,8 +2731,8 @@
             <span aria-hidden="true">+</span>
           </button>
           <div class="faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1">
-            Each stick is formulated with 100mg added L-theanine. Final label details should match
-            the production specification before launch.
+            Each single-serve stick (5g) contains 100mg of added L-theanine alongside
+            ceremonial-grade matcha for calm, steady focus.
           </div>
         </div>
 
@@ -1786,8 +2764,8 @@
             <span aria-hidden="true">+</span>
           </button>
           <div class="faq-answer" id="faq-a4" role="region" aria-labelledby="faq-q4">
-            Each serving is designed to be close to zero calories. Final calorie values should be
-            confirmed through the final formula and nutrition calculation.
+            Each serving is lightly balanced with allulose instead of table sugar for a low-calorie
+            cup. Check the Nutrition Facts panel on the box for exact per-serving values.
           </div>
         </div>
 
@@ -1804,27 +2782,81 @@
       </div>
     </section>
 
-    <section class="waitlist" id="waitlist">
-      <a class="btn primary" href="https://www.amazon.com/dp/B0HCL88TWN?th=1" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+    <section class="newsletter" id="list" aria-label="Origreen email list">
+      <div class="newsletter-card">
+        <div class="newsletter-copy">
+          <span class="kicker">Stay Connected</span>
+          <h2>Join the Origreen List.</h2>
+          <p>
+            Simple matcha recipes, calm-focus notes, and early access to new flavors &amp; Amazon offers.
+          </p>
+        </div>
+        <div>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <label for="newsletterEmail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">Email address</label>
+            <input id="newsletterEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+            <button type="submit">Join the List</button>
+          </form>
+          <div class="newsletter-note">No spam &mdash; only thoughtful updates. Unsubscribe anytime.</div>
+          <div class="newsletter-status" id="newsletterStatus" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop-cta" id="shop">
+      <div class="shop-card">
+        <div class="shop-pack">
+          <img src="assets/pack.webp" alt="Origreen Calm Focus Matcha 30 single-serve sticks box" width="1200" height="1200" loading="lazy" decoding="async">
+        </div>
+        <div class="shop-copy">
+          <span class="kicker">Origreen Calm Focus Matcha</span>
+          <h2>Ready for a calmer afternoon?</h2>
+          <p>
+            30 single-serve sticks of ceremonial-grade matcha with 100mg added L-theanine &mdash;
+            shake, stir, and go in 15 seconds.
+          </p>
+          <div class="shop-bullets">
+            <span>30 Sticks (150g)</span>
+            <span>Vegan &middot; Non-GMO &middot; Gluten-Free</span>
+            <span>Available on Amazon</span>
+          </div>
+          <a class="btn primary" href="https://www.amazon.com/dp/B0HCL88TWN?th=1" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer>
-    <div>
-      <div class="logo"><img class="logo-img logo-img-footer" src="assets/logo-white.png" alt="Origreen" width="269" height="240"></div>
-      <p>Functional matcha for calm focus.</p>
+    <div class="footer-top">
+      <div>
+        <div class="logo"><img class="logo-img logo-img-footer" src="assets/logo-white.png" alt="Origreen" width="269" height="240"></div>
+        <p>Functional matcha for calm focus. Smooth ceremonial-grade matcha with 100mg added L-theanine in portable single-serve sticks.</p>
+      </div>
+      <div class="footer-links" aria-label="Footer navigation">
+        <a href="#why">Why OG</a>
+        <a href="#formula">Formula</a>
+        <a href="#inside">What&rsquo;s Inside</a>
+        <a href="#origin">Origin</a>
+        <a href="#moments">Moments</a>
+        <a href="#rituals">Make It Yours</a>
+        <a href="#guides">Journal</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://www.amazon.com/dp/B0HCL88TWN?th=1" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+      </div>
     </div>
-    <div class="footer-links" aria-label="Footer navigation">
-      <a href="#why">Why OG</a>
-      <a href="#formula">Formula</a>
-      <a href="#origin">Origin</a>
-      <a href="#moments">Moments</a>
-      <a href="#faq">FAQ</a>
-      <a href="#waitlist">Waitlist</a>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Origreen. All rights reserved.</span>
+      <span class="footer-disclaimer">*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.</span>
     </div>
   </footer>
 
-  <!-- Internal compliance reminder: final claims, ingredient statement, certification language, caffeine/L-theanine amounts, calorie values, and label details must be reviewed against final formula and documentation before launch. -->
+  <div class="sticky-mobile-cta" id="stickyMobileCta" aria-label="Quick purchase bar">
+    <div class="sticky-mobile-meta">
+      <strong>OG Matcha &middot; 30 Sticks</strong>
+      <span>100mg Added L-Theanine</span>
+    </div>
+    <a class="sticky-mobile-btn" href="https://www.amazon.com/dp/B0HCL88TWN?th=1" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+  </div>
 
   <script>
     const menuToggle = document.getElementById("menuToggle");
@@ -1854,6 +2886,66 @@
         button.setAttribute("aria-expanded", String(isOpen));
       });
     });
+
+    const stickyCta = document.getElementById("stickyMobileCta");
+    const heroSection = document.querySelector(".hero");
+    const shopSection = document.getElementById("shop");
+    if (stickyCta && heroSection && shopSection && "IntersectionObserver" in window) {
+      let heroVisible = true;
+      let shopVisible = false;
+      const syncSticky = () => {
+        stickyCta.classList.toggle("visible", !heroVisible && !shopVisible);
+      };
+      new IntersectionObserver((entries) => {
+        heroVisible = entries[0].isIntersecting;
+        syncSticky();
+      }, { threshold: 0.15 }).observe(heroSection);
+      new IntersectionObserver((entries) => {
+        shopVisible = entries[0].isIntersecting;
+        syncSticky();
+      }, { threshold: 0.15 }).observe(shopSection);
+    }
+
+    // Set your Formspree / Klaviyo / Cloudflare Worker endpoint here to store signups remotely
+    const NEWSLETTER_ENDPOINT = "";
+    const newsletterForm = document.getElementById("newsletterForm");
+    const newsletterEmail = document.getElementById("newsletterEmail");
+    const newsletterStatus = document.getElementById("newsletterStatus");
+
+    if (newsletterForm && newsletterEmail && newsletterStatus) {
+      newsletterForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const email = newsletterEmail.value.trim();
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          newsletterStatus.textContent = "Please enter a valid email address.";
+          newsletterEmail.focus();
+          return;
+        }
+        if (NEWSLETTER_ENDPOINT) {
+          newsletterStatus.textContent = "Joining...";
+          try {
+            const res = await fetch(NEWSLETTER_ENDPOINT, {
+              method: "POST",
+              headers: { "Content-Type": "application/json", "Accept": "application/json" },
+              body: JSON.stringify({ email, source: "origreen-homepage" })
+            });
+            if (!res.ok) throw new Error("Request failed");
+            newsletterStatus.textContent = "You're on the list — watch your inbox for Origreen updates.";
+            newsletterForm.reset();
+          } catch {
+            newsletterStatus.textContent = "Could not submit right now. Please try again in a moment.";
+          }
+        } else {
+          try {
+            const saved = JSON.parse(localStorage.getItem("origreen_list") || "[]");
+            if (!saved.includes(email)) saved.push(email);
+            localStorage.setItem("origreen_list", JSON.stringify(saved));
+          } catch {}
+          newsletterStatus.textContent = "You're on the list — welcome to Origreen.";
+          newsletterForm.reset();
+        }
+      });
+    }
   </script>
 </body>
 </html>

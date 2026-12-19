@@ -15,9 +15,10 @@ _archive_unused_assets/
 # Node (if applicable)
 node_modules/
 
-# Large single-file HTML (only deploy/index.html is tracked)
+# Large single-file HTML (only deploy HTML pages are tracked)
 *.html
 !deploy/index.html
+!deploy/guides/*.html
 
 
 # Local work folders (previews, audits, extracted images) - not part of the deployed site
